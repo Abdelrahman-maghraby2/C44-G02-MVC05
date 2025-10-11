@@ -7,12 +7,10 @@ using System.Threading.Tasks;
 
 namespace GymMangmentDAL.Reposatories.Interface
 {
-    public interface IPlanReposatory
+    public interface IUniteOfWork
     {
-     IEnumerable<Plan> GetAllPlans();
-        Plan GetPlanById(int id);
-        int AddPlan(Plan plan);
-        int UpdatePlan(Plan plan);
-        int DeletePlan(Plan plan);
+        IGenaricReposatory<TEntitiy> GetReposatory<TEntitiy>() where TEntitiy : BaseEntity, new();
+
+        int SaveChanges();
     }
 }

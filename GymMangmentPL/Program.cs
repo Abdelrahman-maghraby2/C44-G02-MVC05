@@ -29,9 +29,11 @@ namespace GymMangmentPL
             //builder.Services.AddScoped<IGenaricReposatory<Member>, GenaricReposatory<Member>>(); 
 
             //builder.Services.AddScoped(typeof(GenaricReposatory<>),typeof(GenaricReposatory<>));
-            builder.Services.AddScoped(typeof(IGenaricReposatory<>),typeof(GenaricReposatory<>));
+            //builder.Services.AddScoped(typeof(IGenaricReposatory<>),typeof(GenaricReposatory<>));
            
-            builder.Services.AddScoped<IPlanReposatory,PlanPorsatories>();
+            //builder.Services.AddScoped<IPlanReposatory,PlanPorsatories>();
+
+            builder.Services.AddScoped<IUniteOfWork, UniteOfWork>();
 
             var app = builder.Build();
 

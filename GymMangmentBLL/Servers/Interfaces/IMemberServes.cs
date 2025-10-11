@@ -18,5 +18,7 @@ namespace GymMangmentBLL.Servers.Interfaces
         MemberToUpdateViewModel? GetMemberToUpdate(int MemberId);
 
         bool UpdateMemberDetails(int MemberId, MemberToUpdateViewModel memberToUpdate);
+
+        bool RemoveMember(int MemberId);
     }
 }

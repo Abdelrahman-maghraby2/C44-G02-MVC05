@@ -13,27 +13,19 @@ namespace GymMangmentBLL.Servers.Classes
 {
     internal class MemberServes : IMemberServes
     {
-        private readonly IGenaricReposatory<Member> _memberReposatory;
-        private readonly IGenaricReposatory<MemberShip> _membershipReposatory;
-        private readonly IPlanReposatory _planReposatory;
-        private readonly IGenaricReposatory<HealthRecord> _healthRecordreposatory;
+        private readonly IUniteOfWork _uniteOfWork;
 
-        public MemberServes(IGenaricReposatory<Member> memberReposatory,IGenaricReposatory<MemberShip> membershipReposatory,IPlanReposatory planReposatory,IGenaricReposatory<HealthRecord> healthRecordreposatory)
+        public MemberServes(IUniteOfWork uniteOfWork )
         {
-            _memberReposatory = memberReposatory;
-            _membershipReposatory = membershipReposatory;
-            _planReposatory = planReposatory;
-            _healthRecordreposatory = healthRecordreposatory;
+           _uniteOfWork = uniteOfWork;
         }
-
-
 
         //GenaricReposatory<Member> memberReposatory = new GenaricReposatory<Member>();
 
 
         public IEnumerable<MemberViewModel> GetAllMembers()
         {
-            var Members = _memberReposatory.GetAll();
+            var Members = _uniteOfWork.GetReposatory<Member>().GetAll();
 
             if (Members == null || !Members.Any()) return [];
 
@@ -53,6 +45,17 @@ namespace GymMangmentBLL.Servers.Classes
             }
             return MemberViewModels;
         }
+       
+        #region Helaper Methods
+        private bool IsEmailExists(string Email)
+        {
+            return _uniteOfWork.GetReposatory<Member>().GetAll(x => x.Email == Email).Any();
+        }
+        private bool IsPhoneExists(string Phone)
+        {
+            return _uniteOfWork.GetReposatory<Member>().GetAll(x => x.Phone == Phone).Any();
+        }
+        #endregion
 
         public bool CreateMember(CreateMemberViewModel createMember)
         {
@@ -82,7 +85,8 @@ namespace GymMangmentBLL.Servers.Classes
                     }
                 };
 
-                return _memberReposatory.Add(member) > 0;
+                 _uniteOfWork.GetReposatory<Member>().Add(member) ;
+              return  _uniteOfWork.SaveChanges()>0;
             }
             catch
             {
@@ -92,7 +96,7 @@ namespace GymMangmentBLL.Servers.Classes
 
         public MemberViewModel? GetMemberDetails(int MemberId)
         {
-            var member = _memberReposatory.GetById(MemberId);
+            var member = _uniteOfWork.GetReposatory<Member>().GetById(MemberId);
             if (member == null) return null;
 
             var ViewModel = new MemberViewModel()
@@ -107,14 +111,14 @@ namespace GymMangmentBLL.Servers.Classes
                Address= $"{member.Address.BuildingNumber} - {member.Address.Street} - {member.Address.City}"
 
             };
-            var ActivememberShip = _membershipReposatory.GetAll(x => x.MemberId == MemberId).FirstOrDefault();
+            var ActivememberShip = _uniteOfWork.GetReposatory<MemberShip>().GetAll(x => x.MemberId == MemberId).FirstOrDefault();
 
             if (ActivememberShip is not null)
             { 
                 ViewModel.MemberShipStartDate = ActivememberShip.CreatedAt.ToShortDateString();
                 ViewModel.MemberShipEndDate = ActivememberShip.EndDate.ToShortDateString();
 
-                var plan = _planReposatory.GetPlanById(ActivememberShip.PlanId);
+                var plan = _uniteOfWork.GetReposatory<Plan>().GetById(ActivememberShip.PlanId);
                 ViewModel.PlanName = plan?.Name; 
             } 
             return ViewModel;
@@ -122,7 +126,7 @@ namespace GymMangmentBLL.Servers.Classes
 
         public HealthRecordViewModel? GetMemberHealthRecordDetails(int MemberId)
         {
-            var MemberHealthRecord = _healthRecordreposatory.GetById(MemberId);
+            var MemberHealthRecord = _uniteOfWork.GetReposatory<HealthRecord>().GetById(MemberId);
 
             if (MemberHealthRecord == null) return null;
             return new HealthRecordViewModel()
@@ -136,7 +140,7 @@ namespace GymMangmentBLL.Servers.Classes
 
         public MemberToUpdateViewModel? GetMemberToUpdate(int MemberId)
         {
-           var member = _memberReposatory.GetById(MemberId);
+           var member = _uniteOfWork.GetReposatory<Member>().GetById(MemberId);
             if(member == null) return null;
 
             return new MemberToUpdateViewModel()
@@ -156,7 +160,7 @@ namespace GymMangmentBLL.Servers.Classes
             {
                 if (IsEmailExists(memberToUpdate.Email) || IsPhoneExists(memberToUpdate.Phone)) return false;
 
-               var member = _memberReposatory.GetById(MemberId);
+               var member = _uniteOfWork.GetReposatory<Member>().GetById(MemberId);
                 if (member == null) return false;
                 
                 member.Email= memberToUpdate.Email;
@@ -165,21 +169,36 @@ namespace GymMangmentBLL.Servers.Classes
                 member.Address.City= memberToUpdate.City;
                 member.Address.Street= memberToUpdate.Street;
 
-                return _memberReposatory.Update(member) > 0;
+                 _uniteOfWork.GetReposatory<Member>().Update(member) ;
+                return _uniteOfWork.SaveChanges() > 0;
 
             }
             catch { return false; }
         }
+        public bool RemoveMember(int MemberId)
+        {
+            try 
+            {
+                var member = _uniteOfWork.GetReposatory<Member>().GetById(MemberId);
+                if (member == null) return false;
+                 
+                var HasActiveMemberSesstions = _uniteOfWork.GetReposatory<MemberSesstions>()
+                    .GetAll(x => x.MemberId == MemberId && x.Session.StartDate > DateTime.Now).Any();
 
-        #region Helaper Methods
-        private bool IsEmailExists(string Email)
-        {
-            return _memberReposatory.GetAll(x => x.Email == Email).Any();
+                if(HasActiveMemberSesstions) return false;
+
+                var memberShips = _uniteOfWork.GetReposatory<MemberShip>().GetAll(x => x.MemberId == MemberId);
+                if (memberShips.Any())
+                {
+                    foreach(var memberShip in memberShips)
+                        _uniteOfWork.GetReposatory<MemberShip>().Delete(memberShip);
+                }
+                 _uniteOfWork.GetReposatory<Member>().Delete(member) ;
+                return _uniteOfWork.SaveChanges() > 0;
+            }
+            catch { return false; }
         }
-        private bool IsPhoneExists(string Phone)
-        {
-            return _memberReposatory.GetAll(x => x.Phone == Phone).Any();
-        }
-        #endregion
+
+      
     }
 }

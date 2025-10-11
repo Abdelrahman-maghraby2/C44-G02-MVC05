@@ -10,7 +10,7 @@ namespace GymMangmentDAL.Entites
     {
         public string Name { get; set; } = null!;
 
-        public string  Descriptoin { get; set; }
+        public string  Descriptoin { get; set; } = null!;
 
         public int DurationDays { get; set; }
 
