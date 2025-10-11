@@ -18,6 +18,7 @@ namespace GymMangmentDAL.Reposatories.Class
         {
             _dbcontext = dbcontext;
         }
+
         public void Add(TEntity entity)
         {
           _dbcontext.Set<TEntity>().Add(entity);

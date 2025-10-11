@@ -44,7 +44,7 @@ namespace GymMangmentBLL.ViewModel.MemberViewModel
         public string Street { get; set; } = null!;
 
 
-        [Required(ErrorMessage = "Street is required")]
+        [Required(ErrorMessage = "City is required")]
         [StringLength(30, MinimumLength = 2, ErrorMessage = "City must be between 2 and 30 characters.")]
         [RegularExpression(@"^[a-zA-Z\s]+$", ErrorMessage = "City can only contain letters and spaces.")]
 
