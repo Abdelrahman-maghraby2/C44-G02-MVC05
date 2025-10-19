@@ -49,10 +49,10 @@ namespace GymMangmentDAL.Data.Configurations
                               .HasColumnType("varchar")
                               .HasMaxLength(30);
 
-                AddressBuilder.Property(x=>x.BuildingNumber)
-                              .HasColumnName("BuildingNumber")
-                              .HasColumnType("varchar")
-                              .HasMaxLength(30);
+                AddressBuilder.Property(x => x.BuildingNumber)
+                              .HasColumnName("BuildingNumber");
+                            
+                         
             
             });
         }

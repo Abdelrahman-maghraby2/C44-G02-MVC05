@@ -1,4 +1,6 @@
+using GymMangmentBLL;
 using GymMangmentDAL.Data.Contexts;
+using GymMangmentDAL.Data.DataSeed;
 using GymMangmentDAL.Entites;
 using GymMangmentDAL.Reposatories.Class;
 using GymMangmentDAL.Reposatories.Interface;
@@ -34,8 +36,28 @@ namespace GymMangmentPL
             //builder.Services.AddScoped<IPlanReposatory,PlanPorsatories>();
 
             builder.Services.AddScoped<IUniteOfWork, UniteOfWork>();
+            builder.Services.AddScoped<ISesstionReposatory,SesstionReposatory>();
+            builder.Services.AddAutoMapper(x => x.AddProfile(new MappingProfile()));
 
             var app = builder.Build();
+
+            #region SeedData-migrateDB
+
+          using var Scoped= app.Services.CreateScope();
+
+            var dbContext = Scoped.ServiceProvider.GetRequiredService<GymDbcontext>();
+            var PindingMigratoins= dbContext.Database.GetPendingMigrations();
+            if(PindingMigratoins?.Any()??false)
+                dbContext.Database.Migrate();
+
+            GymDbContextDataSeeding.DataSeed(dbContext);
+
+
+            #endregion
+
+
+
+
 
             // Configure the HTTP request pipeline.
             if (!app.Environment.IsDevelopment())
@@ -51,6 +73,11 @@ namespace GymMangmentPL
             app.UseAuthorization();
 
             app.MapStaticAssets();
+            app.MapControllerRoute(
+                name: "Trainer",
+                pattern: "coach/{action}",
+                defaults :new {controllers= "Trainer" , action = "Index" })
+                .WithStaticAssets();
             app.MapControllerRoute(
                 name: "default",
                 pattern: "{controller=Home}/{action=Index}/{id?}")

@@ -4,16 +4,19 @@ using GymMangmentDAL.Data.Contexts;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Metadata;
+using Microsoft.EntityFrameworkCore.Migrations;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 
 #nullable disable
 
-namespace GymMangmentDAL.Data.Migurations
+namespace GymMangmentDAL.Data.Migrations
 {
     [DbContext(typeof(GymDbcontext))]
-    partial class GymDbcontextModelSnapshot : ModelSnapshot
+    [Migration("20251014224732_initialCreate")]
+    partial class initialCreate
     {
-        protected override void BuildModel(ModelBuilder modelBuilder)
+        /// <inheritdoc />
+        protected override void BuildTargetModel(ModelBuilder modelBuilder)
         {
 #pragma warning disable 612, 618
             modelBuilder
@@ -58,11 +61,11 @@ namespace GymMangmentDAL.Data.Migurations
                     b.Property<decimal>("Height")
                         .HasColumnType("decimal(18,2)");
 
+                    b.Property<string>("Note")
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<decimal>("Weight")
                         .HasColumnType("decimal(18,2)");
-
-                    b.Property<string>("note")
-                        .HasColumnType("nvarchar(max)");
 
                     b.HasKey("Id");
 
@@ -344,10 +347,8 @@ namespace GymMangmentDAL.Data.Migurations
                             b1.Property<int>("MemberId")
                                 .HasColumnType("int");
 
-                            b1.Property<string>("BuildingNumber")
-                                .IsRequired()
-                                .HasMaxLength(30)
-                                .HasColumnType("varchar")
+                            b1.Property<int>("BuildingNumber")
+                                .HasColumnType("int")
                                 .HasColumnName("BuildingNumber");
 
                             b1.Property<string>("City")
@@ -438,10 +439,8 @@ namespace GymMangmentDAL.Data.Migurations
                             b1.Property<int>("TrainerId")
                                 .HasColumnType("int");
 
-                            b1.Property<string>("BuildingNumber")
-                                .IsRequired()
-                                .HasMaxLength(30)
-                                .HasColumnType("varchar")
+                            b1.Property<int>("BuildingNumber")
+                                .HasColumnType("int")
                                 .HasColumnName("BuildingNumber");
 
                             b1.Property<string>("City")

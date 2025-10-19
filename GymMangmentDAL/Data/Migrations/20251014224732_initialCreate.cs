@@ -3,10 +3,10 @@ using Microsoft.EntityFrameworkCore.Migrations;
 
 #nullable disable
 
-namespace GymMangmentDAL.Data.Migurations
+namespace GymMangmentDAL.Data.Migrations
 {
     /// <inheritdoc />
-    public partial class InitialCreate : Migration
+    public partial class initialCreate : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
@@ -40,7 +40,7 @@ namespace GymMangmentDAL.Data.Migurations
                     Phone = table.Column<string>(type: "varchar(11)", maxLength: 11, nullable: false),
                     DateOfBrith = table.Column<DateOnly>(type: "date", nullable: false),
                     Gender = table.Column<int>(type: "int", nullable: false),
-                    BuildingNumber = table.Column<string>(type: "varchar(30)", maxLength: 30, nullable: false),
+                    BuildingNumber = table.Column<int>(type: "int", nullable: false),
                     Street = table.Column<string>(type: "varchar(30)", maxLength: 30, nullable: false),
                     City = table.Column<string>(type: "varchar(30)", maxLength: 30, nullable: false)
                 },
@@ -85,7 +85,7 @@ namespace GymMangmentDAL.Data.Migurations
                     Phone = table.Column<string>(type: "varchar(11)", maxLength: 11, nullable: false),
                     DateOfBrith = table.Column<DateOnly>(type: "date", nullable: false),
                     Gender = table.Column<int>(type: "int", nullable: false),
-                    BuildingNumber = table.Column<string>(type: "varchar(30)", maxLength: 30, nullable: false),
+                    BuildingNumber = table.Column<int>(type: "int", nullable: false),
                     Street = table.Column<string>(type: "varchar(30)", maxLength: 30, nullable: false),
                     City = table.Column<string>(type: "varchar(30)", maxLength: 30, nullable: false)
                 },
@@ -104,7 +104,7 @@ namespace GymMangmentDAL.Data.Migurations
                     Height = table.Column<decimal>(type: "decimal(18,2)", nullable: false),
                     Weight = table.Column<decimal>(type: "decimal(18,2)", nullable: false),
                     BloddType = table.Column<string>(type: "nvarchar(max)", nullable: false),
-                    note = table.Column<string>(type: "nvarchar(max)", nullable: true)
+                    Note = table.Column<string>(type: "nvarchar(max)", nullable: true)
                 },
                 constraints: table =>
                 {

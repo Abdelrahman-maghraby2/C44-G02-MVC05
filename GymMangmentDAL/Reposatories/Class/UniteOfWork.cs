@@ -13,13 +13,18 @@ namespace GymMangmentDAL.Reposatories.Class
     public class UniteOfWork : IUniteOfWork
     {
         private readonly GymDbcontext _dbcontext;
+        private readonly ISesstionReposatory _sesstionReposatory;
 
-        public UniteOfWork(GymDbcontext dbcontext)
+        public UniteOfWork(GymDbcontext dbcontext,ISesstionReposatory sesstionReposatory)
         {
             _dbcontext = dbcontext;
+            _sesstionReposatory = sesstionReposatory;
         }
 
         private readonly Dictionary<Type, object> _reposatories = new();
+
+        public ISesstionReposatory SesstionReposatory { get; }
+
         public IGenaricReposatory<TEntitiy> GetReposatory<TEntitiy>() where TEntitiy : BaseEntity, new()
         {
             var EntitiyType = typeof(TEntitiy);

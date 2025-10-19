@@ -9,6 +9,7 @@ namespace GymMangmentDAL.Reposatories.Interface
 {
     public interface IUniteOfWork
     {
+        public ISesstionReposatory SesstionReposatory { get; }
         IGenaricReposatory<TEntitiy> GetReposatory<TEntitiy>() where TEntitiy : BaseEntity, new();
 
         int SaveChanges();

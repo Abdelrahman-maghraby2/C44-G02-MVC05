@@ -3,12 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\AL-Ahram\\Downloads\\MVC_G02_Demo-main\\MVC_G02_Demo-main\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{815DB875-9F3B-44AE-94D1-13C53E18176F}|GymMangmentBLL\\GymMangmentBLL.csproj|c:\\users\\al-ahram\\downloads\\mvc_g02_demo-main\\mvc_g02_demo-main\\gymmangmentbll\\servers\\interfaces\\imemberserves.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{815DB875-9F3B-44AE-94D1-13C53E18176F}|GymMangmentBLL\\GymMangmentBLL.csproj|solutionrelative:gymmangmentbll\\servers\\interfaces\\imemberserves.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5B0D41C3-5F85-4FCA-BF66-2B09BA43C603}|GymMangmentPL\\GymMangmentPL.csproj|c:\\users\\al-ahram\\downloads\\mvc_g02_demo-main\\mvc_g02_demo-main\\gymmangmentpl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B0D41C3-5F85-4FCA-BF66-2B09BA43C603}|GymMangmentPL\\GymMangmentPL.csproj|solutionrelative:gymmangmentpl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{815DB875-9F3B-44AE-94D1-13C53E18176F}|GymMangmentBLL\\GymMangmentBLL.csproj|c:\\users\\al-ahram\\downloads\\mvc_g02_demo-main\\mvc_g02_demo-main\\gymmangmentbll\\servers\\classes\\memberserves.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{815DB875-9F3B-44AE-94D1-13C53E18176F}|GymMangmentBLL\\GymMangmentBLL.csproj|solutionrelative:gymmangmentbll\\servers\\classes\\memberserves.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5B0D41C3-5F85-4FCA-BF66-2B09BA43C603}|GymMangmentPL\\GymMangmentPL.csproj|c:\\users\\al-ahram\\downloads\\mvc_g02_demo-main\\mvc_g02_demo-main\\gymmangmentpl\\controllers\\trainercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B0D41C3-5F85-4FCA-BF66-2B09BA43C603}|GymMangmentPL\\GymMangmentPL.csproj|solutionrelative:gymmangmentpl\\controllers\\trainercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B0D41C3-5F85-4FCA-BF66-2B09BA43C603}|GymMangmentPL\\GymMangmentPL.csproj|c:\\users\\al-ahram\\downloads\\mvc_g02_demo-main\\mvc_g02_demo-main\\gymmangmentpl\\controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B0D41C3-5F85-4FCA-BF66-2B09BA43C603}|GymMangmentPL\\GymMangmentPL.csproj|solutionrelative:gymmangmentpl\\controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B0D41C3-5F85-4FCA-BF66-2B09BA43C603}|GymMangmentPL\\GymMangmentPL.csproj|c:\\users\\al-ahram\\downloads\\mvc_g02_demo-main\\mvc_g02_demo-main\\gymmangmentpl\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5B0D41C3-5F85-4FCA-BF66-2B09BA43C603}|GymMangmentPL\\GymMangmentPL.csproj|solutionrelative:gymmangmentpl\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B0D41C3-5F85-4FCA-BF66-2B09BA43C603}|GymMangmentPL\\GymMangmentPL.csproj|c:\\users\\al-ahram\\downloads\\mvc_g02_demo-main\\mvc_g02_demo-main\\gymmangmentpl\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5B0D41C3-5F85-4FCA-BF66-2B09BA43C603}|GymMangmentPL\\GymMangmentPL.csproj|solutionrelative:gymmangmentpl\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B0D41C3-5F85-4FCA-BF66-2B09BA43C603}|GymMangmentPL\\GymMangmentPL.csproj|c:\\users\\al-ahram\\downloads\\mvc_g02_demo-main\\mvc_g02_demo-main\\gymmangmentpl\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B0D41C3-5F85-4FCA-BF66-2B09BA43C603}|GymMangmentPL\\GymMangmentPL.csproj|solutionrelative:gymmangmentpl\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B0D41C3-5F85-4FCA-BF66-2B09BA43C603}|GymMangmentPL\\GymMangmentPL.csproj|c:\\users\\al-ahram\\downloads\\mvc_g02_demo-main\\mvc_g02_demo-main\\gymmangmentpl\\wwwroot\\css\\stylecss.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{5B0D41C3-5F85-4FCA-BF66-2B09BA43C603}|GymMangmentPL\\GymMangmentPL.csproj|solutionrelative:gymmangmentpl\\wwwroot\\css\\stylecss.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,36 +38,102 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 4,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\AL-Ahram\\Downloads\\MVC_G02_Demo-main\\MVC_G02_Demo-main\\GymMangmentPL\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "GymMangmentPL\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\AL-Ahram\\Downloads\\MVC_G02_Demo-main\\MVC_G02_Demo-main\\GymMangmentPL\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "GymMangmentPL\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T22:19:13.305Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "IMemberServes.cs",
-              "DocumentMoniker": "C:\\Users\\AL-Ahram\\Downloads\\MVC_G02_Demo-main\\MVC_G02_Demo-main\\GymMangmentBLL\\Servers\\Interfaces\\IMemberServes.cs",
-              "RelativeDocumentMoniker": "GymMangmentBLL\\Servers\\Interfaces\\IMemberServes.cs",
-              "ToolTip": "C:\\Users\\AL-Ahram\\Downloads\\MVC_G02_Demo-main\\MVC_G02_Demo-main\\GymMangmentBLL\\Servers\\Interfaces\\IMemberServes.cs",
-              "RelativeToolTip": "GymMangmentBLL\\Servers\\Interfaces\\IMemberServes.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "TrainerController.cs",
+              "DocumentMoniker": "C:\\Users\\AL-Ahram\\Downloads\\MVC_G02_Demo-main\\MVC_G02_Demo-main\\GymMangmentPL\\Controllers\\TrainerController.cs",
+              "RelativeDocumentMoniker": "GymMangmentPL\\Controllers\\TrainerController.cs",
+              "ToolTip": "C:\\Users\\AL-Ahram\\Downloads\\MVC_G02_Demo-main\\MVC_G02_Demo-main\\GymMangmentPL\\Controllers\\TrainerController.cs",
+              "RelativeToolTip": "GymMangmentPL\\Controllers\\TrainerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-11T13:02:30.935Z",
+              "WhenOpened": "2025-10-18T23:44:39.33Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MemberServes.cs",
-              "DocumentMoniker": "C:\\Users\\AL-Ahram\\Downloads\\MVC_G02_Demo-main\\MVC_G02_Demo-main\\GymMangmentBLL\\Servers\\Classes\\MemberServes.cs",
-              "RelativeDocumentMoniker": "GymMangmentBLL\\Servers\\Classes\\MemberServes.cs",
-              "ToolTip": "C:\\Users\\AL-Ahram\\Downloads\\MVC_G02_Demo-main\\MVC_G02_Demo-main\\GymMangmentBLL\\Servers\\Classes\\MemberServes.cs",
-              "RelativeToolTip": "GymMangmentBLL\\Servers\\Classes\\MemberServes.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAmwDEAAAAwAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "MemberController.cs",
+              "DocumentMoniker": "C:\\Users\\AL-Ahram\\Downloads\\MVC_G02_Demo-main\\MVC_G02_Demo-main\\GymMangmentPL\\Controllers\\MemberController.cs",
+              "RelativeDocumentMoniker": "GymMangmentPL\\Controllers\\MemberController.cs",
+              "ToolTip": "C:\\Users\\AL-Ahram\\Downloads\\MVC_G02_Demo-main\\MVC_G02_Demo-main\\GymMangmentPL\\Controllers\\MemberController.cs",
+              "RelativeToolTip": "GymMangmentPL\\Controllers\\MemberController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-11T13:02:40.381Z",
+              "WhenOpened": "2025-10-18T23:42:36.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AL-Ahram\\Downloads\\MVC_G02_Demo-main\\MVC_G02_Demo-main\\GymMangmentPL\\Program.cs",
+              "RelativeDocumentMoniker": "GymMangmentPL\\Program.cs",
+              "ToolTip": "C:\\Users\\AL-Ahram\\Downloads\\MVC_G02_Demo-main\\MVC_G02_Demo-main\\GymMangmentPL\\Program.cs",
+              "RelativeToolTip": "GymMangmentPL\\Program.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAQwE0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T23:36:49.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\AL-Ahram\\Downloads\\MVC_G02_Demo-main\\MVC_G02_Demo-main\\GymMangmentPL\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "GymMangmentPL\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\AL-Ahram\\Downloads\\MVC_G02_Demo-main\\MVC_G02_Demo-main\\GymMangmentPL\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "GymMangmentPL\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T23:22:32.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\AL-Ahram\\Downloads\\MVC_G02_Demo-main\\MVC_G02_Demo-main\\GymMangmentPL\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "GymMangmentPL\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\AL-Ahram\\Downloads\\MVC_G02_Demo-main\\MVC_G02_Demo-main\\GymMangmentPL\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "GymMangmentPL\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAMgBAAAAAAAAAAAAALcBAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T23:06:53.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Stylecss.css",
+              "DocumentMoniker": "C:\\Users\\AL-Ahram\\Downloads\\MVC_G02_Demo-main\\MVC_G02_Demo-main\\GymMangmentPL\\wwwroot\\css\\Stylecss.css",
+              "RelativeDocumentMoniker": "GymMangmentPL\\wwwroot\\css\\Stylecss.css",
+              "ToolTip": "C:\\Users\\AL-Ahram\\Downloads\\MVC_G02_Demo-main\\MVC_G02_Demo-main\\GymMangmentPL\\wwwroot\\css\\Stylecss.css",
+              "RelativeToolTip": "GymMangmentPL\\wwwroot\\css\\Stylecss.css",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAjwK8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-18T20:00:36.558Z",
               "EditorCaption": ""
             }
           ]

@@ -81,7 +81,7 @@ namespace GymMangmentBLL.Servers.Classes
                         Height = createMember.HealthRecordViewModel.Heigth,
                         Weight = createMember.HealthRecordViewModel.Weigth,
                         BloddType = createMember.HealthRecordViewModel.BloodType,
-                        note = createMember.HealthRecordViewModel.HealthNote
+                        Note = createMember.HealthRecordViewModel.HealthNote
                     }
                 };
 
@@ -134,7 +134,7 @@ namespace GymMangmentBLL.Servers.Classes
                 Weigth= MemberHealthRecord.Weight,
                 Heigth= MemberHealthRecord.Height,
                 BloodType   = MemberHealthRecord.BloddType,
-                HealthNote= MemberHealthRecord.note
+                HealthNote= MemberHealthRecord.Note,
             };
         }
 

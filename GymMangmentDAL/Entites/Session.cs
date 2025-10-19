@@ -8,7 +8,7 @@ namespace GymMangmentDAL.Entites
 {
     public class Session:BaseEntity
     {
-        public string Description { get; set; } = null!;
+        public string Descriptoin { get; set; } = null!;
 
         public int Capacity { get; set; }
          

@@ -14,8 +14,10 @@ namespace GymMangmentBLL.Servers.Interfaces
         TrainerViewModels? GetTrainerDetails(int TrainerId);
 
         UpdateTrainerViewModels? GetTrainerToUpdate(int TrainerId);
-        bool UpdateTrainer(int TrainerId, UpdateTrainerViewModels UpdateTrainer);
+        bool UpdateTrainer(UpdateTrainerViewModels UpdateTrainer, int TrainerId);
 
         bool RemoveTrainer(int TrainerId);
+
+        bool CreateTrainer(CreateTrainerViewModel createTrainer);
     }
 }

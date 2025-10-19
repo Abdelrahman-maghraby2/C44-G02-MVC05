@@ -10,3 +10,16 @@ D:\MVC\Sectoin 02\Demo\GymMangmentSystemSolution\GymMangmentDAL\obj\Debug\net9.0
 D:\MVC\Sectoin 02\Demo\GymMangmentSystemSolution\GymMangmentDAL\obj\Debug\net9.0\refint\GymMangmentDAL.dll
 D:\MVC\Sectoin 02\Demo\GymMangmentSystemSolution\GymMangmentDAL\obj\Debug\net9.0\GymMangmentDAL.pdb
 D:\MVC\Sectoin 02\Demo\GymMangmentSystemSolution\GymMangmentDAL\obj\Debug\net9.0\ref\GymMangmentDAL.dll
+C:\Users\AL-Ahram\Downloads\MVC_G02_Demo-main\MVC_G02_Demo-main\GymMangmentDAL\bin\Debug\net9.0\GymMangmentDAL.deps.json
+C:\Users\AL-Ahram\Downloads\MVC_G02_Demo-main\MVC_G02_Demo-main\GymMangmentDAL\bin\Debug\net9.0\GymMangmentDAL.dll
+C:\Users\AL-Ahram\Downloads\MVC_G02_Demo-main\MVC_G02_Demo-main\GymMangmentDAL\bin\Debug\net9.0\GymMangmentDAL.pdb
+C:\Users\AL-Ahram\Downloads\MVC_G02_Demo-main\MVC_G02_Demo-main\GymMangmentDAL\obj\Debug\net9.0\GymMangmentDAL.csproj.AssemblyReference.cache
+C:\Users\AL-Ahram\Downloads\MVC_G02_Demo-main\MVC_G02_Demo-main\GymMangmentDAL\obj\Debug\net9.0\GymMangmentDAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AL-Ahram\Downloads\MVC_G02_Demo-main\MVC_G02_Demo-main\GymMangmentDAL\obj\Debug\net9.0\GymMangmentDAL.AssemblyInfoInputs.cache
+C:\Users\AL-Ahram\Downloads\MVC_G02_Demo-main\MVC_G02_Demo-main\GymMangmentDAL\obj\Debug\net9.0\GymMangmentDAL.AssemblyInfo.cs
+C:\Users\AL-Ahram\Downloads\MVC_G02_Demo-main\MVC_G02_Demo-main\GymMangmentDAL\obj\Debug\net9.0\GymMangmentDAL.csproj.CoreCompileInputs.cache
+C:\Users\AL-Ahram\Downloads\MVC_G02_Demo-main\MVC_G02_Demo-main\GymMangmentDAL\obj\Debug\net9.0\GymMangmentDAL.sourcelink.json
+C:\Users\AL-Ahram\Downloads\MVC_G02_Demo-main\MVC_G02_Demo-main\GymMangmentDAL\obj\Debug\net9.0\GymMangmentDAL.dll
+C:\Users\AL-Ahram\Downloads\MVC_G02_Demo-main\MVC_G02_Demo-main\GymMangmentDAL\obj\Debug\net9.0\refint\GymMangmentDAL.dll
+C:\Users\AL-Ahram\Downloads\MVC_G02_Demo-main\MVC_G02_Demo-main\GymMangmentDAL\obj\Debug\net9.0\GymMangmentDAL.pdb
+C:\Users\AL-Ahram\Downloads\MVC_G02_Demo-main\MVC_G02_Demo-main\GymMangmentDAL\obj\Debug\net9.0\ref\GymMangmentDAL.dll

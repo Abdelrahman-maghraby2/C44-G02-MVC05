@@ -60,8 +60,9 @@ namespace GymMangmentBLL.Servers.Classes
             {
                 Descriptoin = Plan.Descriptoin,
                 DurationDays = Plan.DurationDays,
-                Price = Plan.Price,
-                PlanName = Plan.Name
+                PlanName = Plan.Name,
+                Price = Plan.Price
+
             };
         }
 
@@ -89,8 +90,8 @@ namespace GymMangmentBLL.Servers.Classes
                 var Plan = _uniteOfWork.GetReposatory<Plan>().GetById(PlanId);
                 if (Plan == null || HasActiveMemberShip(PlanId)) return false;
 
-                (Plan.DurationDays, Plan.Descriptoin, Plan.Price, Plan.CreatedAt) =
-                    (UpdatePlan.DurationDays, UpdatePlan.Descriptoin, UpdatePlan.Price, DateTime.Now);
+               (Plan.Descriptoin, Plan.DurationDays, Plan.Price, Plan.UpdatedAt) =
+                    (UpdatePlan.Descriptoin, UpdatePlan.DurationDays, UpdatePlan.Price, DateTime.Now);
                 _uniteOfWork.GetReposatory<Plan>().Update(Plan);
                 return _uniteOfWork.SaveChanges() > 0;
             }

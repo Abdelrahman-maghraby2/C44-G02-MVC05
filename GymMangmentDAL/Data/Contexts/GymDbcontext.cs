@@ -14,10 +14,10 @@ namespace GymMangmentDAL.Data.Contexts
         public GymDbcontext(DbContextOptions<GymDbcontext> options):base(options)
         {
         }
-        //protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
-        //{
-        //    optionsBuilder.UseSqlServer("Server = .; Database =GymMangmentGroup01 ; Trusted_Connection = true; TrustServerCertificate=true");
-        //}
+        protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+        {
+            optionsBuilder.UseSqlServer("Server = .; Database =GymMangmentGroup00 ; Trusted_Connection = true; TrustServerCertificate=true");
+        }
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             modelBuilder.ApplyConfigurationsFromAssembly(Assembly.GetExecutingAssembly());
